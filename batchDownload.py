@@ -23,8 +23,8 @@ import os
 
 # List of sessions you'd like to download. They go to the Data folder in the 
 # current directory.
-sessionList = ['7272a71a-e70a-4794-a253-39e11cb7542c',
-               'abe79267-646f-436b-a19e-a9e1d8f32807']
+sessionList = ['6f1d7767-5cd8-4ae4-b0eb-bfe52d2be5a3',
+               'dd322441-b427-45c8-82db-4de34929382c']
 
 
 # # alternatively, read list of session IDs from CSV column
